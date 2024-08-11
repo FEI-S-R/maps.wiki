@@ -16,7 +16,7 @@
 
 # Exemplo dos carros
 Comandos passo a passo para rodar um exemplo de dois carros andando em linha reta
-1. ign gazebo levels.sdf –levels (iniciará o arquivo level.sdf)
+1. ign gazebo levels.sdf --levels (iniciará o arquivo level.sdf)
 2. abrir outro terminal para poder controlar os robôs
 3. ign topic -t "/model/vehicle_blue/cmd_vel" -m ignition.msgs.Twist -p "linear: {x: 4.0}" (para andar com o carro azul)
 4. ign topic -t "/model/vehicle_red/cmd_vel" -m ignition.msgs.Twist -p "linear: {x: 4.0}" (para andar com o carro vermelho)
