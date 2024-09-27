@@ -72,3 +72,11 @@
     </world>
 </sdf>
 ```
+Para adicionar um modelo do site Fuel, Link:(https://gazebosim.org/docs/fortress/fuel_insert/)
+```xml
+        <include>
+            <uri>
+                https://fuel.gazebosim.org/1.0/kennywang/models/Mine Cart Engine
+            </uri>
+        </include>
+```
