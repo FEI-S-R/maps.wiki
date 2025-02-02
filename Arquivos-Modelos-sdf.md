@@ -11,6 +11,6 @@
 
 * Modelo 5 - Pallet Terrain  
 
-* Modelo 6 -
+* Modelo 6 - Height Rails  
 
-* Modelo 7 -
+* Modelo 7 - K-Rails  
