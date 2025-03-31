@@ -23,3 +23,7 @@
 * Modelo 7 - K-Rails  
 ![image](https://github.com/user-attachments/assets/a54f45dc-5dc0-46db-9d19-ba516c3f5cfb)  
 ![image](https://github.com/user-attachments/assets/a56402ca-6066-4822-949b-86ec99aadded)  
+
+* Modelo 8 - Pinwheel Slope
+
+* Modelo 9 - Dexterity
