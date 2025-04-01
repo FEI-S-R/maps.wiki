@@ -33,6 +33,8 @@
 
 * Modelo 8 - Pinwheel Slope  
 ![image](https://github.com/user-attachments/assets/a44edab0-94ef-4009-af8b-746de9be159a)  
+![image](https://github.com/user-attachments/assets/81f2df4d-71e4-4963-9ce3-c9317bb5a44a)  
 
 * Modelo 9 - Dexterity  
 ![image](https://github.com/user-attachments/assets/37343cd0-68e4-4231-b1ee-a02ee1549f95)  
+![image](https://github.com/user-attachments/assets/2495584d-2da5-40ce-9bff-a051ce8b251b)  
